@@ -1,0 +1,16 @@
+# Chapter index
+
+- [Start here](docs/start.md)
+- [1 · From sensing to recognition](docs/01.md)
+- [2 · Decisions under uncertainty](docs/02.md)
+- [3 · Learning distributions from labeled observations](docs/03.md)
+- [4 · Learning from nearby observations](docs/04.md)
+- [5 · Fitting discriminant scores](docs/05.md)
+- [6 · Inferring structure without labels](docs/06.md)
+- [7 · From pixels to useful primitives](docs/07.md)
+- [8 · Image operations in the frequency plane](docs/08.md)
+- [9 · Describing lines and shapes](docs/09.md)
+- [10 · Working with perspective projection](docs/10.md)
+- [11 · What survives a projective change](docs/11.md)
+- [12 · Describe scenes through objects and relations](docs/12.md)
+- [Sources and edition notes](docs/references.md)

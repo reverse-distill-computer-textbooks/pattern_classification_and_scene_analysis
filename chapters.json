@@ -1,0 +1,58 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Start here"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "1 · From sensing to recognition"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "2 · Decisions under uncertainty"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "3 · Learning distributions from labeled observations"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "4 · Learning from nearby observations"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "5 · Fitting discriminant scores"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "6 · Inferring structure without labels"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "7 · From pixels to useful primitives"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "8 · Image operations in the frequency plane"
+  },
+  {
+    "file": "docs/09.md",
+    "title": "9 · Describing lines and shapes"
+  },
+  {
+    "file": "docs/10.md",
+    "title": "10 · Working with perspective projection"
+  },
+  {
+    "file": "docs/11.md",
+    "title": "11 · What survives a projective change"
+  },
+  {
+    "file": "docs/12.md",
+    "title": "12 · Describe scenes through objects and relations"
+  },
+  {
+    "file": "docs/references.md",
+    "title": "Sources and edition notes"
+  }
+]
